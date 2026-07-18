@@ -1,0 +1,160 @@
+@import "./fonts.css";
+@import "tailwindcss";
+
+/* ============================================================
+   DESIGN TOKENS
+   Palette born from GNORT's own README badges: deep navy +
+   antique gold. Dark is the native mode; light flips to a warm
+   paper tone so the gold keeps its warmth instead of turning
+   into "generic SaaS blue-on-white".
+   ============================================================ */
+:root {
+  --bg: #faf7f0;
+  --surface: #ffffff;
+  --surface-2: #f3ede0;
+  --ink: #1a1a2e;
+  --ink-soft: #4a4a5e;
+  --muted: #8a8a9a;
+  --border: #e6ddc8;
+  --gold: #b8860b;
+  --gold-soft: #d4af37;
+  --ring: rgba(184, 134, 11, 0.35);
+  --shadow-color: 30 20% 10%;
+}
+
+:root.dark {
+  --bg: #12121f;
+  --surface: #1a1a2e;
+  --surface-2: #21213a;
+  --ink: #f3efe3;
+  --ink-soft: #c9c5d8;
+  --muted: #8886a0;
+  --border: #2e2e48;
+  --gold: #d4af37;
+  --gold-soft: #e8c766;
+  --ring: rgba(212, 175, 55, 0.35);
+  --shadow-color: 240 40% 2%;
+}
+
+* {
+  border-color: var(--border);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: "Be Vietnam Pro", ui-sans-serif, system-ui, sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+::selection {
+  background-color: var(--gold-soft);
+  color: #12121f;
+}
+
+/* Focus ring — always visible, never suppressed */
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* ============================================================
+   SQUIRCLE SYSTEM — the page's signature.
+   One UI-style superellipse corners instead of plain rounded
+   rects, used consistently for avatar, icon tiles, and cards.
+   ============================================================ */
+.squircle {
+  border-radius: 28% / 28%;
+  -webkit-mask-image: -webkit-radial-gradient(white, black);
+}
+
+.squircle-sm {
+  border-radius: 32%;
+}
+
+@supports (corner-shape: squircle) {
+  .squircle, .squircle-sm {
+    corner-shape: squircle;
+    border-radius: 26%;
+  }
+}
+
+.card-surface {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.hover-shadow:hover {
+  box-shadow: 0 12px 32px -12px hsl(var(--shadow-color) / 0.25);
+}
+
+.theme-option {
+  background-color: transparent;
+}
+.theme-option.is-active {
+  background-color: var(--bg);
+}
+.theme-option:not(.is-active):hover {
+  background-color: color-mix(in srgb, var(--bg) 60%, transparent);
+}
+
+.eyebrow {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.text-ink { color: var(--ink); }
+.text-ink-soft { color: var(--ink-soft); }
+.text-muted { color: var(--muted); }
+.bg-surface { background-color: var(--surface); }
+.bg-surface-2 { background-color: var(--surface-2); }
+.bg-app { background-color: var(--bg); }
+.border-app { border-color: var(--border); }
+
+/* Reveal-on-scroll */
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1), transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Skeleton shimmer for the embedded GitHub stat images */
+.skeleton {
+  background: linear-gradient(90deg, var(--surface-2) 25%, var(--border) 37%, var(--surface-2) 63%);
+  background-size: 400% 100%;
+  animation: shimmer 1.6s ease infinite;
+}
+@keyframes shimmer {
+  0% { background-position: 100% 50%; }
+  100% { background-position: 0 50%; }
+}
+
+/* Scrollbar, subtle brand tint */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover { background: var(--gold); }

@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "title": "GNORT — Lập trình viên Full-stack"
+  },
+  "nav": {
+    "about": "Giới thiệu",
+    "skills": "Kỹ năng",
+    "services": "Dịch vụ",
+    "stats": "Thống kê",
+    "contact": "Liên hệ"
+  },
+  "roles": [
+    "Lập trình viên Full-stack",
+    "Đam mê PWA",
+    "Yêu thích UI/UX",
+    "Xây dựng sản phẩm song ngữ VI / EN"
+  ],
+  "hero": {
+    "eyebrow": "Hồ sơ năng lực",
+    "greeting": "Xin chào, mình là",
+    "description": "Mình xây dựng các ứng dụng web sạch sẽ, song ngữ, hoạt động offline-first — PWA thuần JavaScript và sản phẩm React + Vite, theo chuẩn Material Design 3.",
+    "cta_primary": "Xem sản phẩm",
+    "cta_secondary": "Liên hệ ngay",
+    "scroll": "Cuộn để khám phá"
+  },
+  "about": {
+    "eyebrow": "Giới thiệu",
+    "title": "Xây dựng sản phẩm mượt mà như ứng dụng gốc, dù chỉ chạy trên trình duyệt",
+    "items": [
+      { "title": "Ưu tiên PWA", "desc": "Ứng dụng song ngữ Việt / Anh theo chuẩn Material Design 3, cài đặt được như ứng dụng gốc." },
+      { "title": "Công nghệ cốt lõi", "desc": "Vanilla JS PWA, React + Vite, ASP.NET Core, Supabase, Google Apps Script." },
+      { "title": "Luôn có tuỳ chỉnh giao diện", "desc": "Mỗi dự án đều có theme sáng, tối và theo hệ thống, lưu lại bằng localStorage." },
+      { "title": "Sẵn sàng triển khai", "desc": "Sản phẩm được đóng gói và bàn giao dưới dạng file ZIP sẵn sàng triển khai." },
+      { "title": "Giao diện tối giản", "desc": "Giao diện sạch với icon bo góc squircle kiểu One UI — không dùng emoji trong sản phẩm." },
+      { "title": "Đang tìm hiểu thêm", "desc": "Đang đào sâu về Supabase, dữ liệu real-time và luồng OAuth." }
+    ]
+  },
+  "skills": {
+    "eyebrow": "Kỹ năng",
+    "title": "Công cụ làm nghề",
+    "categories": {
+      "frontend": { "label": "Frontend", "items": "HTML/CSS/JS thuần, React, Vite, Tailwind CSS, Material Design 3" },
+      "backend": { "label": "Backend", "items": "Node.js, ASP.NET Core, Google Apps Script" },
+      "database": { "label": "Cơ sở dữ liệu", "items": "Supabase, MongoDB, SQLite (sql.js), Google Sheets" },
+      "other": { "label": "Khác", "items": "PWA (Service Worker, Manifest), Chrome Extension API, Canvas API, Chart.js / Recharts" }
+    },
+    "stack_title": "Công nghệ sử dụng"
+  },
+  "services": {
+    "eyebrow": "Dịch vụ",
+    "title": "Mình có thể xây dựng gì cho bạn",
+    "list": [
+      { "title": "Phát triển PWA", "desc": "Ứng dụng web tiến bộ hoạt động offline-first, cài đặt như ứng dụng gốc." },
+      { "title": "Ứng dụng React + Vite", "desc": "Ứng dụng web hiện đại, hiệu năng cao, tích hợp backend (Supabase / Firebase)." },
+      { "title": "Tiện ích mở rộng Chrome", "desc": "Xây dựng tiện ích mở rộng trình duyệt theo yêu cầu." },
+      { "title": "Thiết kế UI/UX", "desc": "Giao diện theo chuẩn Material Design 3, mặc định song ngữ Việt / Anh." },
+      { "title": "Tích hợp API", "desc": "Tích hợp API bên thứ ba — Google Sheets, API Ninjas, OAuth, và nhiều hơn nữa." },
+      { "title": "Giải pháp Full-stack", "desc": "Triển khai toàn diện từ frontend, backend đến cơ sở dữ liệu." }
+    ]
+  },
+  "stats": {
+    "eyebrow": "GitHub",
+    "title": "Hoạt động & thống kê",
+    "profile_views": "Lượt xem hồ sơ",
+    "followers": "Theo dõi trên GitHub",
+    "loading": "Đang tải thống kê trực tiếp từ GitHub…"
+  },
+  "contact": {
+    "eyebrow": "Liên hệ",
+    "title": "Cùng nhau xây dựng điều gì đó",
+    "description": "Sẵn sàng nhận việc freelance, hợp tác, và trò chuyện thú vị — bằng tiếng Việt hoặc tiếng Anh.",
+    "email_copy": "Sao chép email",
+    "email_copied": "Đã sao chép!",
+    "github": "Trang GitHub"
+  },
+  "footer": {
+    "quote": "Code không chỉ là công việc — đó là cách mình kể câu chuyện của mình bằng ngôn ngữ của máy móc.",
+    "made_with": "Thiết kế & xây dựng bởi",
+    "ai_note": "với sự hỗ trợ của Claude (Anthropic)",
+    "back_to_top": "Lên đầu trang",
+    "rights": "Đã đăng ký bản quyền."
+  },
+  "theme": {
+    "label": "Giao diện",
+    "light": "Sáng",
+    "dark": "Tối",
+    "system": "Hệ thống"
+  },
+  "lang": {
+    "label": "Ngôn ngữ"
+  }
+}

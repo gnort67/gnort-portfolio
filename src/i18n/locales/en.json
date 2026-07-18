@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "title": "GNORT — Full-stack Developer"
+  },
+  "nav": {
+    "about": "About",
+    "skills": "Skills",
+    "services": "Services",
+    "stats": "Stats",
+    "contact": "Contact"
+  },
+  "roles": [
+    "Full-stack Developer",
+    "PWA Enthusiast",
+    "UI/UX Lover",
+    "Bilingual VI / EN Builder"
+  ],
+  "hero": {
+    "eyebrow": "Portfolio",
+    "greeting": "Hi there, I'm",
+    "description": "I build clean, bilingual, offline-first web apps — vanilla JS PWAs and React + Vite products, styled to Material Design 3 standards.",
+    "cta_primary": "View my work",
+    "cta_secondary": "Get in touch",
+    "scroll": "Scroll to explore"
+  },
+  "about": {
+    "eyebrow": "About me",
+    "title": "Building products that feel native, even in a browser tab",
+    "items": [
+      { "title": "PWA-first products", "desc": "Bilingual Vietnamese / English apps following Material Design 3, installable like native apps." },
+      { "title": "Core stack", "desc": "Vanilla JS PWA, React + Vite, ASP.NET Core, Supabase, Google Apps Script." },
+      { "title": "Themeable by default", "desc": "Every project ships with light, dark, and system themes, saved with localStorage." },
+      { "title": "Ready-to-deploy", "desc": "Products are packaged and delivered as ready-to-deploy ZIP files." },
+      { "title": "Deliberate UI", "desc": "Clean interfaces with One UI–style squircle icons — no emoji in production UI." },
+      { "title": "Currently exploring", "desc": "Diving deeper into Supabase, real-time data, and OAuth flows." }
+    ]
+  },
+  "skills": {
+    "eyebrow": "Skills",
+    "title": "Tools of the trade",
+    "categories": {
+      "frontend": { "label": "Frontend", "items": "Vanilla HTML/CSS/JS, React, Vite, Tailwind CSS, Material Design 3" },
+      "backend": { "label": "Backend", "items": "Node.js, ASP.NET Core, Google Apps Script" },
+      "database": { "label": "Database", "items": "Supabase, MongoDB, SQLite (sql.js), Google Sheets" },
+      "other": { "label": "Other", "items": "PWA (Service Worker, Manifest), Chrome Extension API, Canvas API, Chart.js / Recharts" }
+    },
+    "stack_title": "Tech stack"
+  },
+  "services": {
+    "eyebrow": "Services",
+    "title": "What I can build for you",
+    "list": [
+      { "title": "PWA Development", "desc": "Offline-first progressive web apps that install like native apps." },
+      { "title": "React + Vite Apps", "desc": "Modern, high-performance web apps with backend integration (Supabase / Firebase)." },
+      { "title": "Chrome Extensions", "desc": "Custom browser extensions built to spec." },
+      { "title": "UI/UX Design", "desc": "Interfaces following Material Design 3, bilingual VI / EN by default." },
+      { "title": "API Integration", "desc": "Third-party APIs — Google Sheets, API Ninjas, OAuth, and more." },
+      { "title": "Full-stack Solutions", "desc": "End-to-end delivery across frontend, backend, and database." }
+    ]
+  },
+  "stats": {
+    "eyebrow": "GitHub",
+    "title": "Activity & stats",
+    "profile_views": "Profile views",
+    "followers": "Follow on GitHub",
+    "loading": "Loading live stats from GitHub…"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Let's build something together",
+    "description": "Open to freelance work, collaborations, and interesting conversations — in Vietnamese or English.",
+    "email_copy": "Copy email",
+    "email_copied": "Copied!",
+    "github": "GitHub profile"
+  },
+  "footer": {
+    "quote": "Code isn't just work — it's how I tell my story in the language of machines.",
+    "made_with": "Designed & built by",
+    "ai_note": "with the help of Claude (Anthropic)",
+    "back_to_top": "Back to top",
+    "rights": "All rights reserved."
+  },
+  "theme": {
+    "label": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "lang": {
+    "label": "Language"
+  }
+}
